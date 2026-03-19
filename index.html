@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rénov'Expert - Entreprise de Rénovation Générale</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js"></script>
+  </head>
+  <body>
+    <div class="demo-banner">
+      🎨 Démo créée par
+      <a href="https://lafabriqueducode.fr">La Fabrique du Code</a> — Ceci est
+      un exemple de ce que nous pouvons faire pour votre entreprise
+    </div>
+    <div class="phone-bar">
+      <span>📞 Devis gratuit et rapide —</span
+      ><a id="pb-link" href="#">chargement...</a>
+    </div>
+    <header>
+      <nav>
+        <div class="logo" id="hdr-logo">...</div>
+        <ul class="nav-links">
+          <li><a href="#prestations">Prestations</a></li>
+          <li><a href="#realisations">Réalisations</a></li>
+          <li><a href="#confiance">Pourquoi nous</a></li>
+          <li><a href="#avis">Avis clients</a></li>
+          <li><a href="#devis" class="nav-cta">Devis gratuit</a></li>
+        </ul>
+        <div class="burger"><span></span><span></span><span></span></div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <div class="hero-badge" id="hero-badge"></div>
+        <h1>
+          Votre rénovation,<br /><em>réalisée</em> comme<br />vous l'imaginez.
+        </h1>
+        <p class="hero-sub">
+          Salle de bain, cuisine, extension, ravalement… Nous prenons en charge
+          tous vos travaux de A à Z, avec des artisans qualifiés et un suivi de
+          chantier transparent.
+        </p>
+        <div class="hero-actions">
+          <a href="#devis" class="btn-primary">Demander un devis gratuit</a
+          ><a href="#realisations" class="btn-ghost">Voir nos réalisations →</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num" id="s0"></div>
+            <div class="stat-label">Chantiers réalisés</div>
+          </div>
+          <div>
+            <div class="stat-num" id="s1"></div>
+            <div class="stat-label">D'expérience</div>
+          </div>
+          <div>
+            <div class="stat-num" id="s2"></div>
+            <div class="stat-label">Note Google</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-placeholder">
+          <img
+            src="https://res.cloudinary.com/dlnbsf2ed/image/upload/v1773912088/long-shot-hommes-travaillant-ensemble_23-2149343675_1_pop7bp.jpg"
+            alt="photo chantier"
+          />
+        </div>
+        <div class="hero-img-overlay"></div>
+      </div>
+    </section>
+
+    <section class="prestations" id="prestations">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Nos prestations</span>
+          <h2 class="section-title">
+            Tous vos travaux,<br />un seul interlocuteur.
+          </h2>
+          <p class="section-sub">
+            De la salle de bain à l'extension complète, nous intervenons sur
+            tous les postes de rénovation avec nos propres équipes qualifiées.
+          </p>
+        </div>
+        <div class="prestations-grid">
+          <div class="presta-card">
+            <span class="presta-icon">🛁</span>
+            <h3>Rénovation salle de bain</h3>
+            <p>
+              Remplacement de baignoire, douche à l'italienne, carrelage,
+              plomberie et électricité. Chantier clé en main en 5 à 10 jours.
+            </p>
+            <a href="#devis" class="presta-more">Devis gratuit →</a>
+          </div>
+          <div class="presta-card">
+            <span class="presta-icon">🍳</span>
+            <h3>Rénovation cuisine</h3>
+            <p>
+              Meubles sur mesure, plan de travail, crédence, électroménager
+              encastré. Cuisine fonctionnelle et esthétique selon votre budget.
+            </p>
+            <a href="#devis" class="presta-more">Devis gratuit →</a>
+          </div>
+          <div class="presta-card">
+            <span class="presta-icon">🏠</span>
+            <h3>Extension & surélévation</h3>
+            <p>
+              Agrandissement de maison, création de pièce supplémentaire,
+              surélévation. Permis de construire et maîtrise d'œuvre inclus.
+            </p>
+            <a href="#devis" class="presta-more">Devis gratuit →</a>
+          </div>
+          <div class="presta-card">
+            <span class="presta-icon">🎨</span>
+            <h3>Ravalement & peinture</h3>
+            <p>
+              Ravalement de façade, enduits intérieurs, peinture toutes
+              surfaces. Résultats durables avec des produits de qualité
+              professionnelle.
+            </p>
+            <a href="#devis" class="presta-more">Devis gratuit →</a>
+          </div>
+          <div class="presta-card">
+            <span class="presta-icon">🪟</span>
+            <h3>Menuiseries & isolation</h3>
+            <p>
+              Remplacement de fenêtres, portes, volets. Isolation des murs et
+              combles. Éligible aux aides MaPrimeRénov' selon conditions.
+            </p>
+            <a href="#devis" class="presta-more">Devis gratuit →</a>
+          </div>
+          <div class="presta-card">
+            <span class="presta-icon">⚡</span>
+            <h3>Électricité & plomberie</h3>
+            <p>
+              Mise aux normes électriques, tableau divisionnaire, plomberie
+              complète. Travaux réalisés par des artisans certifiés.
+            </p>
+            <a href="#devis" class="presta-more">Devis gratuit →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="realisations" id="realisations">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Nos réalisations</span>
+          <h2 class="section-title" style="color: white">
+            Ce que nous avons<br />accompli pour nos clients.
+          </h2>
+          <p class="section-sub">
+            Chaque chantier est différent. Voici quelques exemples récents dans
+            la région.
+          </p>
+        </div>
+        <div class="real-grid">
+          <div class="real-card">
+            <div
+              class="real-img-box"
+              style="background: linear-gradient(135deg, #3d3530, #2c2826)"
+            >
+              <img
+                src="https://res.cloudinary.com/dlnbsf2ed/image/upload/v1773912089/baignade-minimaliste-baignoire-blanche-plante-interieur_124865-85635_oqjfs1.jpg"
+                alt="photo sdb"
+              />
+              <div class="real-tag" id="rt0">Salle de bain</div>
+            </div>
+            <div class="real-info">
+              <h3 id="rh0">Rénovation complète — Amiens</h3>
+              <p id="rd0">Douche italienne + baignoire îlot · 8 jours</p>
+            </div>
+          </div>
+          <div class="real-card">
+            <div
+              class="real-img-box"
+              style="background: linear-gradient(135deg, #2c3530, #1c2520)"
+            >
+              <img
+                src="https://res.cloudinary.com/dlnbsf2ed/image/upload/v1773912089/tiroirs-interieurs-cuisine-moderne-blanche-luxueuse-ont-sorti-porte-du-lave-vaisselle-ouverte_97070-2514_rj7qa7.jpg"
+                alt="photo cuisine"
+              />
+              <div class="real-tag" id="rt1">Cuisine</div>
+            </div>
+            <div class="real-info">
+              <h3 id="rh1">Cuisine ouverte sur mesure — Arras</h3>
+              <p id="rd1">Abattage de cloison + îlot · Budget 18 000€</p>
+            </div>
+          </div>
+          <div class="real-card">
+            <div
+              class="real-img-box"
+              style="background: linear-gradient(135deg, #352c30, #251c20)"
+            >
+              <img
+                src="https://res.cloudinary.com/dlnbsf2ed/image/upload/v1773912078/papier-peint-art-unique-hd-4_783884-342448_c8e0e0.jpg"
+                alt="photo veranda"
+              />
+              <div class="real-tag" id="rt2">Extension</div>
+            </div>
+            <div class="real-info">
+              <h3 id="rh2">Véranda 25m² — Lille</h3>
+              <p id="rd2">Conception + permis + construction · 6 semaines</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="confiance" id="confiance">
+      <div class="container">
+        <div class="confiance-grid">
+          <div>
+            <span class="section-label">Pourquoi nous choisir</span>
+            <h2 class="section-title">
+              Vous méritez une entreprise<br />sur qui
+              <em style="color: var(--accent); font-style: italic">compter.</em>
+            </h2>
+            <p class="section-sub" style="margin-top: 16px">
+              Pas de sous-traitance surprise, pas de devis qui explose en cours
+              de route. On travaille avec nos propres équipes et on vous tient
+              informé à chaque étape.
+            </p>
+            <ul class="confiance-list" style="margin-top: 28px">
+              <li>
+                <span class="check">✓</span> Devis détaillé gratuit sous 48h
+              </li>
+              <li>
+                <span class="check">✓</span> Artisans salariés — pas de
+                sous-traitance
+              </li>
+              <li>
+                <span class="check">✓</span> Garantie décennale + assurance RC
+                Pro
+              </li>
+              <li>
+                <span class="check">✓</span> Respect des délais contractuels
+              </li>
+              <li>
+                <span class="check">✓</span> Suivi de chantier par photos et
+                compte-rendu
+              </li>
+            </ul>
+          </div>
+          <div class="labels-grid">
+            <div class="label-card">
+              <div class="label-icon">🏅</div>
+              <h4>Qualibat</h4>
+              <p>Certification qualité artisanat bâtiment</p>
+            </div>
+            <div class="label-card">
+              <div class="label-icon">⚡</div>
+              <h4>RGE</h4>
+              <p>Reconnu Garant de l'Environnement</p>
+            </div>
+            <div class="label-card">
+              <div class="label-icon">🛡️</div>
+              <h4>Décennale</h4>
+              <p>Garantie 10 ans sur tous nos travaux</p>
+            </div>
+            <div class="label-card">
+              <div class="label-icon">💰</div>
+              <h4>MaPrimeRénov'</h4>
+              <p>Aide à la constitution de votre dossier</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="avis" id="avis">
+      <div class="container">
+        <div class="section-header" style="text-align: center">
+          <span class="section-label" style="display: block; text-align: center"
+            >Avis clients</span
+          >
+          <h2 class="section-title" id="avis-title" style="text-align: center">
+            Ils ont fait confiance<br />à notre entreprise.
+          </h2>
+        </div>
+        <div class="avis-grid">
+          <div class="avis-card">
+            <div class="stars">★★★★★</div>
+            <p class="avis-text" id="at0">
+              Chantier réalisé en 7 jours comme prévu. Équipe sérieuse, propre
+              et vraiment à l'écoute. La salle de bain est magnifique, on ne
+              regrette pas du tout.
+            </p>
+            <div class="avis-author">
+              <div class="avis-avatar" id="ai0">M</div>
+              <div>
+                <div class="avis-name" id="an0">Marie-Claire B.</div>
+                <div class="avis-location" id="al0">
+                  Amiens · Rénovation salle de bain
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="avis-card">
+            <div class="stars">★★★★★</div>
+            <p class="avis-text" id="at1">
+              Devis clair, prix respecté, délai tenu. Pour une extension c'est
+              rare de pouvoir dire ça. Je recommande sans hésiter à toute ma
+              famille et mes collègues.
+            </p>
+            <div class="avis-author">
+              <div class="avis-avatar" id="ai1">T</div>
+              <div>
+                <div class="avis-name" id="an1">Thomas L.</div>
+                <div class="avis-location" id="al1">
+                  Lille · Extension véranda
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="avis-card">
+            <div class="stars">★★★★★</div>
+            <p class="avis-text" id="at2">
+              On a fait refaire toute la cuisine. Le résultat dépasse nos
+              attentes. Ils nous ont guidés dans nos choix et le suivi était
+              top, avec des photos régulières.
+            </p>
+            <div class="avis-author">
+              <div class="avis-avatar" id="ai2">S</div>
+              <div>
+                <div class="avis-name" id="an2">Sophie & David R.</div>
+                <div class="avis-location" id="al2">
+                  Arras · Rénovation cuisine
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="devis" id="devis">
+      <div class="container">
+        <div class="devis-wrapper">
+          <div class="devis-left">
+            <span class="section-label">Contact</span>
+            <h2 class="section-title" style="color: white">
+              Parlons de votre<br />projet.
+            </h2>
+            <p>
+              Décrivez-nous votre projet en quelques lignes. Nous vous rappelons
+              sous 24h pour convenir d'une visite gratuite et vous établir un
+              devis détaillé.
+            </p>
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="icon">📞</div>
+                <div>
+                  <a id="ct-tel" href="#">06 00 00 00 00</a><br /><span
+                    style="font-size: 12px; color: rgba(255, 255, 255, 0.4)"
+                    id="ct-hrs"
+                    >Lun–Ven 8h–18h</span
+                  >
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="icon">✉️</div>
+                <div><a id="ct-mail" href="#">contact@entreprise.fr</a></div>
+              </div>
+              <div class="contact-item">
+                <div class="icon">📍</div>
+                <div id="ct-zone">France</div>
+              </div>
+            </div>
+          </div>
+          <div class="devis-form">
+            <h3>Demande de devis gratuit</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Prénom *</label><input type="text" placeholder="Jean" />
+              </div>
+              <div class="form-group">
+                <label>Nom *</label><input type="text" placeholder="Dupont" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Téléphone *</label
+                ><input type="tel" placeholder="06 00 00 00 00" />
+              </div>
+              <div class="form-group">
+                <label>Ville *</label
+                ><input type="text" id="ville-placeholder" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Type de travaux *</label
+              ><select>
+                <option value="">Sélectionnez...</option>
+                <option>Rénovation salle de bain</option>
+                <option>Rénovation cuisine</option>
+                <option>Extension / surélévation</option>
+                <option>Ravalement / peinture</option>
+                <option>Menuiseries / isolation</option>
+                <option>Électricité / plomberie</option>
+                <option>Rénovation complète</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Décrivez votre projet</label
+              ><textarea
+                placeholder="Ex : Rénovation complète salle de bain 8m², douche à l'italienne, nouveau carrelage..."
+              ></textarea>
+            </div>
+            <button class="btn-submit" type="button">
+              Envoyer ma demande →
+            </button>
+            <p class="form-note">
+              ✓ Réponse sous 24h · Visite et devis 100% gratuits
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <h2>Besoin d'un devis rapide ?</h2>
+        <p>
+          Notre équipe vous rappelle sous 24h et se déplace gratuitement pour
+          évaluer vos travaux.
+        </p>
+        <a href="#" class="cta-btn" id="cta-btn">Appeler maintenant</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo" id="ftr-logo">...</div>
+          <p id="ftr-desc">
+            Entreprise de rénovation générale. Artisans qualifiés, garantie
+            décennale, devis gratuit.
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Prestations</h4>
+          <a href="#prestations">Salle de bain</a
+          ><a href="#prestations">Cuisine</a><a href="#prestations">Extension</a
+          ><a href="#prestations">Ravalement</a
+          ><a href="#prestations">Isolation</a>
+        </div>
+        <div class="footer-section" id="ftr-zones">
+          <h4>Zones</h4>
+          <a href="#">—</a><a href="#">—</a><a href="#">—</a><a href="#">—</a
+          ><a href="#">—</a>
+        </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <p id="ftr-tel">📞 —</p>
+          <p id="ftr-mail">✉️ —</p>
+          <p id="ftr-hrs">🕒 —</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span id="ftr-copy">© 2026 — Tous droits réservés.</span>
+        <div class="watermark">
+          Site créé par
+          <a href="https://lafabriqueducode.fr"
+            >La Fabrique du Code — Gérald François</a
+          >
+          · Ceci est une démo
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
